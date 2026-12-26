@@ -1,0 +1,22 @@
+[project]
+name = "local-triage-mcp"
+version = "0.1.0"
+description = "Tier-1 local MLX triage MCP server for stateless context reduction"
+readme = "HANDOFF.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=2.0.0",
+    "openai>=1.50.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["server"]
